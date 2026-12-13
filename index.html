@@ -1,33 +1,35 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>عالم الخيال | </title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عالم الخيال |</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="site-header">
-    <div>
-      <h1>عالم الخيال</h1>
-      <p>مكتبة قصصي الخيالية ومغامراتي</p>
-    </div>
-    <button id="theme-btn" type="button">الوضع الليلي</button>
-  </header>
+<body id="page-story" class="page-story">
+    <header id="site-header" class="site-header">
+        <div id="header-brand" class="header-brand">
+            <h1 id="site-title" class="site-title">عالم الخيال |</h1>
+        </div>
+        <div id="header-controls" class="header-controls">
+            <button type="button" id="dark-mode-toggle" class="dark-mode-toggle">الوضع الليلي</button>
+            <a href="../index.html" id="home-link" class="home-link">الرئيسية</a>
+        </div>
+    </header>
 
-  <main class="container">
-    <section class="stories-grid" id="stories-list"></section>
-  </main>
+    <main id="main-content" class="main-content">
+        <article id="story-card" class="story-card">
+            <h2 id="story-heading" class="story-heading">حارس الساعة المكسورة</h2>
+            <div id="story-divider" class="story-divider"></div>
+            <div id="story-content" class="story-content">
+                <p class="story-text">في بلدة هادئة تقع وسط الجبال، كان هناك برج ساعة قديم توقف عن العمل منذ سنوات طويلة. سكان البلدة كانوا يظنون أن الساعة تعطلت بسبب قدمها، لكن «يوسف»، وهو شاب يحب إصلاح الأدوات القديمة، كان يلاحظ كل يوم في تمام الساعة السادسة مساءً أن عقارب الساعة تهتز للحظة صغيرة ثم تقف مرة أخرى.</p>
+                <p class="story-text">قرر يوسف الصعود إلى أعلى البرج ليعرف السبب الحقيقي. هناك وجد ساعة ضخمة مصنوعة من النحاس، وبجانبها دفتر ملاحظات تركه صانع الساعة الأول. كان مكتوباً في الدفتر أن هذه الساعة لا تقيس الوقت العادي فقط، بل تحفظ ذكريات البلدة المهمة، وأنها توقفت عندما فُقد «الترس الفضي» الذي يربط بين عقاربها وبين أرشيف الذكريات الموجود أسفل البرج.</p>
+                <p class="story-text">بدأ يوسف يبحث في أرجاء البرج حتى وجد الترس الفضي مخفياً داخل صندوق صغير خلف باب خشبي ضيق. وعندما أعاده إلى مكانه الصحيح في الساعة، بدأت العقارب تتحرك بانتظام من جديد، ومع كل دقة كانت تظهر على جدران الغرفة صور خفيفة من ماضي البلدة، مثل أول سوق أُقيم فيها، ولحظة بناء الجسر القديم، ووجوه أهلها القدامى.</p>
+                <p class="story-text">منذ ذلك اليوم، عادت الساعة لتدق في موعدها كل يوم، وأصبح يوسف هو المسؤول عن العناية بها وحمايتها. تعلم يوسف أن الحفاظ على الذكريات والتاريخ لا يقل أهمية عن التطلع للمستقبل، لأن ما نعرفه عن الماضي هو الذي يساعدنا على فهم حاضرنا وبناء خطواتنا القادمة.</p>
+            </div>
+        </article>
+    </main>
 
-  <div class="modal hidden" id="story-modal">
-    <div class="modal-box">
-      <button class="close-btn" id="close-modal" type="button">✕</button>
-      <span class="modal-tag" id="modal-tag"></span>
-      <h2 id="modal-title"></h2>
-      <p class="modal-text" id="modal-body"></p>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
