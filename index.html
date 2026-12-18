@@ -1,35 +1,116 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>عالم الخيال |</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حكايات — الصفحة الرئيسية</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #162033;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Tahoma", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0%, var(--bg) 65%);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 32px 16px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      color: #ffffff;
+    }
+
+    p.subtitle {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .stories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .story-link {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .story-link:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: var(--accent);
+      background: rgba(245, 158, 11, 0.14);
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .story-link h2 {
+      margin: 0 0 8px;
+      font-size: 1.25rem;
+      color: #ffffff;
+    }
+
+    .story-link span.desc {
+      display: block;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
 </head>
-<body id="page-story" class="page-story">
-    <header id="site-header" class="site-header">
-        <div id="header-brand" class="header-brand">
-            <h1 id="site-title" class="site-title">عالم الخيال |</h1>
-        </div>
-        <div id="header-controls" class="header-controls">
-            <button type="button" id="dark-mode-toggle" class="dark-mode-toggle">الوضع الليلي</button>
-            <a href="../index.html" id="home-link" class="home-link">الرئيسية</a>
-        </div>
+<body>
+  <main class="container">
+    <header>
+      <h1>مكتبة القصص</h1>
+      <p class="subtitle">اختار القصة اللي حابب تقرأها دلوقتي.</p>
     </header>
 
-    <main id="main-content" class="main-content">
-        <article id="story-card" class="story-card">
-            <h2 id="story-heading" class="story-heading">خريطة المدينة العائمة</h2>
-            <div id="story-divider" class="story-divider"></div>
-            <div id="story-content" class="story-content">
-                <p class="story-text">في مدينة ساحلية يلفها الضباب في الصباح الباكر، كان «كريم» يعمل مساعداً في مكتبة قديمة تبيع الخرائط والكتب النادرة. وفي أحد الأيام، أثناء فرز مجموعة من الأوراق القديمة في قبو المكتبة، عثر كريم على خريطة مرسومة على جلد رقيق تُظهر مدينة كاملة ترتفع فوق السحب وتُسمى «سماء النور»، ومعها ملاحظة تقول إن المدينة لا تظهر إلا لمن يجد «فانوس الرياح» الموجود في أعلى منارة الميناء.</p>
-                <p class="story-text">لم يصدّق كريم الأمر في البداية، لكنه قرر أن يختبر الفكرة بنفسه بعد غروب الشمس. صعد إلى منارة الميناء القديمة التي كانت مغلقة منذ سنوات، وهناك وسط الغبار وجد فانوساً زجاجياً صغيراً بداخله شعلة هادئة لا تنطفئ مهما اشتدت الرياح. وبمجرد أن رفع كريم الفانوس نحو السماء، بدأت السحب تتفرق في نقطة واحدة، وظهر ظل أبراج وممرات معلّقة في الجو كأنها مدينة حقيقية تسبح في الفضاء.</p>
-                <p class="story-text">قاد الفانوس خطوات كريم عبر جسر حجري ضيق ظهر فجأة فوق الأمواج ليصل إلى بوابة المدينة العائمة. هناك التقى بحارس البوابة الذي شرح له أن سكان المدينة كانوا يبتعدون عن ضوضاء العالم وصراعاته، لكنهم يحتفظون بكل اختراع مفيد وفكرة بنّاءة تُترك في الأرض، وأن هذه المدينة ليست مكاناً للهروب، بل مكان لإعادة شحن الأفكار والعودة بها لخدمة الناس.</p>
-                <p class="story-text">قضى كريم ساعات قليلة يتجول بين حدائقها المعلّقة ومكتبتها الكبيرة، ثم عاد إلى مدينته الساحلية قبل الفجر ومعه دفتر مليء بالأفكار الجديدة لتطوير مكتبته ومساعدة أهل بلدته. أدرك كريم أن الخيال الحقيقي لا يبعدنا عن الواقع، بل يمنحنا رؤية أوسع لنصنع واقعاً أفضل في المكان الذي نعيش فيه.</p>
-            </div>
-        </article>
-    </main>
+    <section class="stories-grid" aria-label="قائمة القصص">
+      <a class="story-link" href="story-harbor.html">
+        <span class="tag">قصة مصورة</span>
+        <h2>مفتاح الميناء القديم</h2>
+        <span class="desc">حكاية شاب يفتح مخزناً منسياً على رصيف ليلي.</span>
+      </a>
 
-    <script src="script.js"></script>
+      <!-- لو عندك قصة تانية، انسخ الكارت ده وغير الاسم والرابط -->
+      <a class="story-link" href="broken-clock.html">
+        <span class="tag">قصة</span>
+        <h2>حارس الساعة المكسورة</h2>
+        <span class="desc">أضف هنا وصف مختصر للقصة وتأكد من تطابق اسم الملف.</span>
+      </a>
+    </section>
+  </main>
 </body>
 </html>
